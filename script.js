@@ -1,84 +1,87 @@
 
-// GYMZONE - Main JavaScript
+// Tombol pendaftaran kelas
+const tombolDaftar = document.getElementById("signupButton");
+const tombolKelas = document.getElementById("courseButton");
 
-document.addEventListener("DOMContentLoaded", function () {
+// Fungsi untuk mendaftar kelas
+function daftarKelas() {
+    let nama = prompt("Masukkan nama lengkap:");
 
-    // PROSES REGISTRASI
-    const registerForm = document.querySelector("#registrationForm");
-
-    if (registerForm) {
-        registerForm.addEventListener("submit", function(event) {
-            event.preventDefault();
-
-            const nama = document.querySelector("#nama").value.trim();
-            const email = document.querySelector("#email").value.trim().toLowerCase();
-            const nomor = document.querySelector("#nomor").value.trim();
-            const password = document.querySelector("#password").value;
-
-            let users = JSON.parse(localStorage.getItem("gymzoneUsers")) || [];
-
-            const emailTerdaftar = users.find(user => user.email === email);
-
-            if (emailTerdaftar) {
-                alert("Email sudah terdaftar. Silakan login.");
-                return;
-            }
-
-            const userBaru = {
-                nama: nama,
-                email: email,
-                nomor: nomor,
-                password: password
-            };
-
-            users.push(userBaru);
-
-            localStorage.setItem("gymzoneUsers", JSON.stringify(users));
-
-            alert("Registrasi berhasil! Silakan login.");
-
-            window.location.href = "login.html";
-        });
+    if (nama === null) {
+        return;
     }
 
-    // PROSES LOGIN
-    const loginForm = document.querySelector("#loginForm");
+    nama = nama.trim();
 
-    if (loginForm) {
-        loginForm.addEventListener("submit", function(event) {
-            event.preventDefault();
-
-            const email = document.querySelector("#email").value.trim().toLowerCase();
-            const password = document.querySelector("#password").value;
-
-            const users = JSON.parse(localStorage.getItem("gymzoneUsers")) || [];
-
-            const user = users.find(function(data) {
-                return data.email === email && data.password === password;
-            });
-
-            if (user) {
-                localStorage.setItem("gymzoneCurrentUser", JSON.stringify({
-                    nama: user.nama,
-                    email: user.email
-                }));
-
-                alert("Login berhasil! Selamat datang di GYMZONE.");
-
-                window.location.href = "kelas.html";
-            } else {
-                alert("Email atau password salah. Silakan coba lagi.");
-            }
-        });
+    if (nama === "") {
+        alert("Nama harus diisi terlebih dahulu.");
+        return;
     }
 
-    // TOMBOL KEMBALI
-    const backButton = document.querySelector(".back-button");
+    let pilihan = prompt(
+        "Pilih kelas olahraga:\n" +
+        "1. Fitness\n" +
+        "2. Yoga\n" +
+        "3. Zumba\n" +
+        "4. Cardio\n\n" +
+        "Masukkan nomor pilihan:"
+    );
 
-    if (backButton) {
-        backButton.addEventListener("click", function() {
-            window.history.back();
-        });
+    if (pilihan === null) {
+        return;
     }
 
+    const daftarPilihan = {
+        "1": "Fitness",
+        "2": "Yoga",
+        "3": "Zumba",
+        "4": "Cardio"
+    };
+
+    if (!daftarPilihan[pilihan]) {
+        alert("Pilihan kelas tidak tersedia.");
+        return;
+    }
+
+    alert(
+        "Pendaftaran berhasil!\n\n" +
+        "Nama: " + nama +
+        "\nKelas: " + daftarPilihan[pilihan] +
+        "\n\nTerima kasih telah memilih FitClass."
+    );
+}
+
+// Event tombol daftar kelas
+tombolDaftar.addEventListener("click", function(event) {
+    event.preventDefault();
+    daftarKelas();
+});
+
+tombolKelas.addEventListener("click", function(event) {
+    event.preventDefault();
+    daftarKelas();
+});
+
+
+// Tombol pemilihan package
+const tombolPaket = document.querySelectorAll(".pilih-paket");
+
+tombolPaket.forEach(function(tombol) {
+    tombol.addEventListener("click", function() {
+
+        const namaPaket = this.getAttribute("data-package");
+
+        const konfirmasi = confirm(
+            "Kamu memilih " + namaPaket +
+            ".\nLanjutkan pendaftaran?"
+        );
+
+        if (konfirmasi) {
+            alert(
+                "Pilihan paket berhasil!\n" +
+                "Paket: " + namaPaket +
+                "\n\nSilakan lanjutkan proses pendaftaran."
+            );
+        }
+    });
 });

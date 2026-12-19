@@ -1,0 +1,492 @@
+
+* {
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, sans-serif;
+    background: #101510;
+    color: #eeeeee;
+}
+
+.wrapper {
+    width: 1100px;
+    max-width: 90%;
+    margin: auto;
+    position: relative;
+}
+
+.logo a {
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 30%;
+    color: #70db75;
+}
+
+.menu {
+    float: none;
+}
+
+nav .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+}
+
+nav ul li {
+    float: none;
+}
+
+nav ul li a {
+    display: block;
+    color: #eeeeee;
+    font-weight: bold;
+    text-align: center;
+    padding: 0 12px;
+    line-height: 80px;
+}
+
+nav ul li a:hover {
+    color: #70db75;
+}
+
+section {
+    margin: auto;
+    display: flex;
+    margin-bottom: 50px;
+    align-items: center;
+    gap: 30px;
+}
+
+section img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.kolom {
+    margin-top: 60px;
+    margin-bottom: 40px;
+}
+
+.kolom .deskripsi {
+    font-size: 18px;
+    font-weight: bold;
+    color: #70db75;
+}
+
+h2 {
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #70db75;
+    width: 100%;
+    line-height: 45px;
+}
+
+a.tbl-biru {
+    background: #319b3b;
+    border-radius: 30px;
+    margin-top: 20px;
+    margin-left: 5px;
+    padding: 15px;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.tbl-biru:hover {
+    background: #24752c;
+}
+
+a.tbl-pink {
+    background: #319b3b;
+    border-radius: 30px;
+    margin-top: 20px;
+    padding: 15px 20px;
+    color: #ffffff;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.tbl-pink:hover {
+    background: #24752c;
+}
+
+p {
+    margin: 10px 0px;
+    padding: 5px 0px;
+    line-height: 1.7;
+}
+
+.tengah {
+    text-align: center;
+    width: 100%;
+}
+
+.tutor-list {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.kartu-tutor {
+    width: 20%;
+    margin: 0 auto;
+}
+
+.kartu-tutor img {
+    width: 80%;
+    border-radius: 50%;
+}
+
+.kartu-tutor p {
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+    color: #70db75;
+}
+
+.partners-list {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.kartu-partners {
+    width: 20%;
+    margin: 0 auto;
+}
+
+.kartu-partners img {
+    width: 60%;
+    border-radius: 50%;
+}
+
+#contact {
+    background: #172017;
+    padding: 50px 0px;
+    border-top: 1px solid #315b34;
+}
+
+.footer {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+}
+
+.footer-section {
+    width: 22%;
+    margin: 0 auto;
+}
+
+h3 {
+    font-weight: 800;
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #70db75;
+    width: 100%;
+}
+
+#copyright {
+    text-align: center;
+    width: 100%;
+    padding: 30px 0px;
+    margin-top: 0px;
+    background: #101510;
+    color: #aaaaaa;
+}
+
+/* Bagian jadwal kelas */
+.jadwal-list {
+    gap: 20px;
+    justify-content: center;
+}
+
+.jadwal-card {
+    width: 22%;
+    padding: 25px 15px;
+    background: #1b261c;
+    border: 1px solid #319b3b;
+    border-radius: 10px;
+}
+
+.jadwal-card h3 {
+    color: #70db75;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.jadwal-card p {
+    color: #eeeeee;
+    margin: 5px 0;
+}
+
+/* Bagian package */
+.package-list {
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+}
+
+.package-card {
+    width: 30%;
+    margin: 0;
+    background: #eeeeee;
+    color: #222222;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.package-card .package-price {
+    background: #319b3b;
+    color: white;
+    padding: 18px 5px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.package-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.package-card h3 {
+    color: #172017;
+    font-size: 23px;
+    margin: 15px 5px;
+}
+
+.package-card p {
+    color: #333333;
+    margin: 3px 0;
+    padding: 3px;
+}
+
+.pilih-paket {
+    background: #319b3b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pilih-paket:hover {
+    background: #24752c;
+}
+
+/* Tampilan tablet */
+@media screen and (max-width: 991.98px) {
+    .wrapper {
+        width: 90%;
+    }
+
+    .logo a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        float: none;
+    }
+
+    nav {
+        display: block;
+        line-height: 60px;
+    }
+
+    nav .menu {
+        width: 100%;
+        margin: 0;
+        float: none;
+    }
+
+    nav .menu ul {
+        text-align: center;
+        margin: auto;
+        line-height: 50px;
+    }
+
+    nav .menu ul li {
+        display: inline-block;
+        float: none;
+    }
+
+    nav ul li a {
+        padding: 0px 8px;
+    }
+
+    section {
+        display: block;
+    }
+
+    section img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .kartu-tutor {
+        width: 45%;
+        margin-bottom: 20px;
+    }
+
+    .kartu-partners {
+        width: 45%;
+        margin-bottom: 20px;
+    }
+
+    .jadwal-card {
+        width: 45%;
+    }
+
+    .package-card {
+        width: 45%;
+    }
+
+    .footer-section {
+        width: 45%;
+        margin-bottom: 20px;
+    }
+}
+
+/* Tampilan handphone */
+@media screen and (max-width: 576px) {
+    .logo a {
+        font-size: 32px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+        padding: 0px 5px;
+    }
+
+    h2 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+
+    .kartu-tutor {
+        width: 50%;
+    }
+
+    .kartu-partners {
+        width: 100%;
+    }
+
+    .jadwal-card,
+    .package-card {
+        width: 100%;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+}
+/* Background halaman beranda */
+#home {
+    width: 100%;
+    min-height: 600px;
+    margin: 0;
+    padding: 100px 8%;
+    box-sizing: border-box;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+#home .hero-content {
+    max-width: 650px;
+    color: white;
+}
+
+#home h2 {
+    font-size: 48px;
+    color: #72df78;
+    margin: 20px 0;
+}
+
+#home p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+.wrapper {
+    width: 100%;
+    max-width: 100%;
+}
+
+section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+}
+
+#home {
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+}
+#courses {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 80px 10%;
+}
+
+#courses .kolom {
+    flex: 1;
+    text-align: auto;
+    margin: 0;
+}
+
+#courses img {
+    width: 50%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+nav ul li a.tbl-biru {
+    line-height: normal;
+    padding: 15px 20px;
+    margin: 0;
+    border-radius: 30px;
+}
